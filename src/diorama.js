@@ -279,7 +279,7 @@ export function createDioramaViewer(container, { onLoaded, onObjectSelect, sound
   // Load animated GLB
   const loader = new GLTFLoader();
   loader.load(
-    '/diorama.glb',
+    `${import.meta.env.BASE_URL}diorama.glb`,
     (gltf) => {
       const model = gltf.scene;
       dioramaRoot = model;
